@@ -1,0 +1,13 @@
+{
+  "name": "daddysaves-research",
+  "owner": {
+    "name": "DaddySavesTheWorld"
+  },
+  "plugins": [
+    {
+      "name": "youtube-research",
+      "source": "./",
+      "description": "Research videos and channels, study hooks, and write scripts using eleven hardened workflows."
+    }
+  ]
+}

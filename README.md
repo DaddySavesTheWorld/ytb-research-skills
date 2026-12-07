@@ -31,6 +31,8 @@ Everything runs on your computer and is free. You only need a free YouTube API k
 
 ## Setup (about 10 minutes)
 
+**For future Codex chats:** install the `youtube-research` plugin once using [plugin/INSTALL.md](plugin/INSTALL.md). The plugin routes to all eleven workflows and sets up a separate writable runtime when needed; you do not need to clone this repository manually. The steps below are for a project-local checkout.
+
 1. Install **Python 3.10+**, **FFmpeg** and **Claude Code** (or Antigravity).
    - Windows: `winget install Gyan.FFmpeg` · Mac: `brew install ffmpeg`
 2. Get the repo and install the Python packages:
