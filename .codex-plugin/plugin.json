@@ -1,0 +1,11 @@
+{
+  "name": "youtube-research",
+  "version": "1.0.0",
+  "description": "YouTube research, channel analysis and scriptwriting with eleven hardened workflows.",
+  "author": {
+    "name": "DaddySavesTheWorld"
+  },
+  "repository": "https://github.com/DaddySavesTheWorld/ytb-research-skills",
+  "license": "MIT",
+  "skills": ["./plugin/skills/youtube-research"]
+}
